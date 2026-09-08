@@ -7,7 +7,7 @@
 ## Descrição
 Tela final do jogo, exibida em dois contextos possíveis:
 
-1.*Derrota — o jogador perdeu todas as vidas durante o combate; os créditos surgem logo após uma breve tela de "Game Over", antes de retornar ao menu
+1. Derrota — o jogador perdeu todas as vidas durante o combate; os créditos surgem logo após uma breve tela de `Game Over`, antes de retornar ao menu
 2. Vitória — o jogador derrota Shan Yu e assiste à cutscene final: com a ajuda do dragão Mushu, Mulan prende Shan Yu no telhado com a própria espada dele, permitindo que um foguete de fogos de artifício seja disparado contra o vilão, derrotando-o. Em seguida, os créditos são exibidos
 
 ## Conteúdo dos Créditos

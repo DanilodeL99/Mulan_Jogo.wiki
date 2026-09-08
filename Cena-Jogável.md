@@ -1,8 +1,7 @@
 # Cena Jogável
 
 ### Esboço do HUD / Cena de Combate
-`image`
-> *Espaço reservado para o esboço do HUD e da cena de combate*
+<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/83b0dc39-7cdf-4a89-a0c1-ce3164c4a128" />
 
 ## Local
 O confronto acontece no **telhado do Palácio Imperial**, na Cidade Imperial — um cenário estreito e inclinado, à noite, iluminado por tochas e, no clímax, pelos fogos de artifício do Ano Novo Chinês.

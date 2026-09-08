@@ -6,7 +6,7 @@ O jogo é um soulslike focado em parry e dodge, ambientado na cena da Batalha Fi
 
 ## Páginas
 
-- [[Cena Menu Inicial]]
+- [[Menu Inicial]]
 - [[Cena Jogável]]
 - [[Mecânica de Vidas]]
 - [[Cena de Créditos]]

@@ -1,8 +1,8 @@
 # Cena de Créditos
 
 ### Esboço da Tela
-`image`
-> *Espaço reservado para o esboço da cena de créditos (se houver)*
+<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/d25239b1-b45a-44c3-9012-47c0f8aae70f" />
+
 
 ## Descrição
 Tela final do jogo, exibida em dois contextos possíveis:

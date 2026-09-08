@@ -1,8 +1,8 @@
 # Cena — Menu Inicial
 
 ### Esboço da Tela
-`image`
-> *Espaço reservado para o esboço do menu inicial*
+<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/9f8f6849-6c06-454d-adbd-2634f52aa5de" />
+
 
 ## Descrição
 Tela inicial do jogo, com o título e a arte de fundo remetendo ao Palácio Imperial à noite (cenário da batalha final). Serve como ponto de entrada e reinício do jogo — é para essa tela que o jogador retorna após a cena de créditos, seja por derrota ou por finalizar o jogo.
